@@ -1,0 +1,5 @@
+{
+  "name": "AI Mannequin Studio",
+  "description": "Upload an image of a piece of clothing and this tool will dress a virtual mannequin with it. Customize the mannequin type, background color, and image size for the perfect product shot.",
+  "requestFramePermissions": []
+}
